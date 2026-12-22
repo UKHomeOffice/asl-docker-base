@@ -1,6 +1,6 @@
 {
   "name": "asl-docker-base",
-  "version": "24.0.0",
+  "version": "24.24.0",
   "description": "nodeJS image used has base in CI/CD for ASL services",
   "main": "index.js",
   "scripts": {
