@@ -1,4 +1,4 @@
-FROM node:24-alpine
+FROM node:24.24.0-alpine
 
 RUN apk add shadow --no-cache
 RUN apk upgrade --no-cache
