@@ -1,6 +1,8 @@
 kind: pipeline
 name: default
 type: kubernetes
+clone:
+  depth: 0
 steps:
   - name: docker build
     image: 340268328991.dkr.ecr.eu-west-2.amazonaws.com/acp/dind
